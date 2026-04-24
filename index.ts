@@ -3,7 +3,7 @@ const app = express()
 app.use(express.json())
 
 
-app.post("/aki-ai" , async(req : Request , res : Response) => {
+app.post("/ask-ai" , async(req : Request , res : Response) => {
     const query = req.body.query;
 
     // check for credits of user using some middleware layer
