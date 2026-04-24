@@ -1,0 +1,25 @@
+import express, { type Request, type Response } from "express"
+const app = express()
+app.use(express.json())
+
+
+app.post("/aki-ai" , async(req : Request , res : Response) => {
+    const query = req.body.query;
+
+    // check for credits of user using some middleware layer
+
+    // check for web resources 
+
+    // build the prompt 
+
+    // get the response from ai 
+
+    // stream back the response to client
+
+
+})
+
+
+app.listen(3000 , () => {
+    console.log("app is listening on port 30000")
+})
