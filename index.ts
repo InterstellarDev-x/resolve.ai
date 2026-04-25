@@ -2,9 +2,11 @@ import express, { type Request, type Response } from "express"
 const app = express()
 app.use(express.json())
 
+let tavily_client = 
+
 
 app.post("/ask-ai" , async(req : Request , res : Response) => {
-    const query = req.body.query;
+    let query = req.body.query;
 
     // check for credits of user using some middleware layer
 
